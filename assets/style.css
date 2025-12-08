@@ -1,0 +1,67 @@
+body {
+  background-color: #f3f4f6;
+  font-family: "Inter", sans-serif;
+  color: #111827;
+}
+
+.dashboard-container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+header {
+  margin-bottom: 30px;
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  text-align: left;
+  padding: 12px;
+  background-color: #f9fafb;
+  color: #6b7280;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+}
+
+td {
+  padding: 16px 12px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.coin-name {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+}
+
+.coin-img {
+  width: 24px;
+  height: 24px;
+}
+
+/* Classes para variação */
+.positive {
+  color: #059669;
+  font-weight: 600;
+} /* Verde Esmeralda */
+.negative {
+  color: #dc2626;
+  font-weight: 600;
+} /* Vermelho Perigo */
+
+.loading {
+  text-align: center;
+  padding: 20px;
+  color: #6b7280;
+}

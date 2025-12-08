@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CryptoTracker | Dashboard Financeiro</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+  <body>
+    <div class="dashboard-container">
+      <header>
+        <h1>📈 Mercado Agora</h1>
+        <p>Acompanhamento em tempo real das Top 10 moedas</p>
+      </header>
+
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>Moeda</th>
+              <th>Preço (BRL)</th>
+              <th>Variação (24h)</th>
+              <th>Market Cap</th>
+            </tr>
+          </thead>
+          <tbody id="crypto-table"></tbody>
+        </table>
+      </div>
+
+      <div id="loading" class="loading">Carregando dados...</div>
+    </div>
+    <script src="scripts/script.js"></script>
+  </body>
+</html>
