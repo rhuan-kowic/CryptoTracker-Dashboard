@@ -2,15 +2,20 @@ body {
   background-color: #f3f4f6;
   font-family: "Inter", sans-serif;
   color: #111827;
+  margin: 0;
+  padding: 0;
 }
 
 .dashboard-container {
   max-width: 1000px;
+  width: 95%;
   margin: 40px auto;
   padding: 20px;
   background: white;
   border-radius: 12px;
   box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  /* Previne que o container "vaze" a tela */
+  box-sizing: border-box;
 }
 
 header {
@@ -19,9 +24,16 @@ header {
   padding-bottom: 20px;
 }
 
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
 table {
   width: 100%;
   border-collapse: collapse;
+  white-space: nowrap;
 }
 
 th {
@@ -54,14 +66,38 @@ td {
 .positive {
   color: #059669;
   font-weight: 600;
-} /* Verde Esmeralda */
+}
 .negative {
   color: #dc2626;
   font-weight: 600;
-} /* Vermelho Perigo */
+}
 
 .loading {
   text-align: center;
   padding: 20px;
   color: #6b7280;
+}
+
+@media (max-width: 768px) {
+  .dashboard-container {
+    margin: 20px auto;
+    padding: 15px;
+    width: 92%;
+  }
+
+  th,
+  td {
+    padding: 12px 8px;
+    font-size: 0.9rem;
+  }
+
+  .coin-img {
+    width: 20px;
+    height: 20px;
+  }
+
+  header {
+    margin-bottom: 15px;
+    padding-bottom: 15px;
+  }
 }
